@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "version": "3.7.86",
+  "base_version": "3.7.86",
+  "base_url": "https://github.com/rajis001/fiehelper-releases/releases/download/pakijo-v3.7.86/FiePakIjoBase.zip",
+  "patch_version": "3.7.86",
+  "patch_url": "",
+  "patch_type": "none",
+  "zip_url": "https://github.com/rajis001/fiehelper-releases/releases/download/pakijo-v3.7.86/FiePakIjo.zip",
+  "updated_at": "2026-12-27T19:25:44.683Z",
+  "entry_script": "run_pakijo_licensed.py"
+}
